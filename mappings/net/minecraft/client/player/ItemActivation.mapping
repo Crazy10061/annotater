@@ -1,0 +1,3 @@
+CLASS net/minecraft/client/player/ItemActivation
+	METHOD reset ()V
+		COMMENT Clears the stored item and tick count.

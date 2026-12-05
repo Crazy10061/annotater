@@ -1,0 +1,3 @@
+CLASS net/minecraft/client/Options
+	FIELD fov Lnet/minecraft/client/OptionInstance;
+		COMMENT The vertical field of view in degrees.
