@@ -1,3 +1,5 @@
 CLASS net/minecraft/world/entity/player/Inventory
+	METHOD clearContent ()V
+		COMMENT Clears items and equipment.
 	METHOD getSelectionSize ()I
 		COMMENT Returns the number of slots in the hotbar.
